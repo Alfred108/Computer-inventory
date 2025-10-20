@@ -1,0 +1,36 @@
+{
+  "IT Equipment": {
+    "Monitors": [
+      {
+        "id": "IT0001",
+        "name": "Monitor",
+        "brand": "Samsung",
+        "model": "QLED789",
+        "serial": "345FRG789",
+        "status": "Available",
+        "location": "Storage",
+        "notes": "Brand New Monitor",
+        "date_added": "2025-10-19 16:59"
+      }
+    ],
+    "Mouse": [],
+    "Keyboards": [],
+    "Desktop": [],
+    "Laptops": [
+      {
+        "id": "IT0001",
+        "name": "Laptop",
+        "brand": "Dell",
+        "model": "D456",
+        "serial": "890FRGD678",
+        "status": "In Use",
+        "location": "I.T. Driector",
+        "notes": "it's under waranty for 3 years",
+        "date_added": "2025-10-19 17:00"
+      }
+    ],
+    "Power Supplies": []
+  },
+  "POS Equipment": [],
+  "DVR Equipment": []
+}
